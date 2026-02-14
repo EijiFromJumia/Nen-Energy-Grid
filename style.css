@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+#energy-display {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 20px;
+  background-color: #f0f0f0;
+  border: 2px solid #333;
+  border-radius: 8px;
+  color: #333;
+}
+
+#grid-container {
+  display: grid;
+  gap: 5px;
+}
+
+.cell {
+  width: 50px;
+  height: 50px;
+  background-color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border: 1px solid #333;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cell:hover {
+  background-color: #9cec9c;
+}
+
+.cell.zero {
+  background-color: #f08080;
+}
+
+.cell.goal {
+    background-color: #f0f080;
+}
+
+.cell.player {
+    background-color: #8280f0;
+}
